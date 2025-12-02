@@ -1,0 +1,87 @@
+{
+  "name": "Psycored - Reducción de Daños y Cuidado Colectivo",
+  "short_name": "Psycored",
+  "description": "Información sobre drogas psicoactivas, fitoterapia, foro, cursos, música, videos, biblioteca y más",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#7C3AED",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icons/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "categories": ["health", "education", "lifestyle", "social"],
+  "lang": "es",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Artículos",
+      "url": "/articulos",
+      "description": "Ver artículos de reducción de daños"
+    },
+    {
+      "name": "Foro",
+      "url": "/foro",
+      "description": "Ir al foro de la comunidad"
+    },
+    {
+      "name": "Chat IA",
+      "url": "/chat",
+      "description": "Hablar con el asistente de IA"
+    },
+    {
+      "name": "Recursos",
+      "url": "/recursos",
+      "description": "Ver teléfonos y recursos de ayuda"
+    }
+  ]
+}
